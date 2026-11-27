@@ -49,16 +49,18 @@ export function EntityTable<Row extends { id: number; nome: string }>(props: Ent
                   {columns.map((column) => (
                     <td key={column.title}>{column.render(row)}</td>
                   ))}
-                  <td className="actions">
-                    <Link href={editPath(row)} className="button button-secondary">
-                      Editar
-                    </Link>
-                    <DeleteButton
-                      name={row.nome}
-                      remove={() => remove(row)}
-                      onDeleted={onDeleted}
-                      onError={setError}
-                    />
+                  <td>
+                    <div className="actions">
+                      <Link href={editPath(row)} className="button button-secondary">
+                        Editar
+                      </Link>
+                      <DeleteButton
+                        name={row.nome}
+                        remove={() => remove(row)}
+                        onDeleted={onDeleted}
+                        onError={setError}
+                      />
+                    </div>
                   </td>
                 </tr>
               ))}
