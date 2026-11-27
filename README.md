@@ -64,6 +64,11 @@ npm run dev                  # http://localhost:3000
 
 Com a aplicação rodando, os testes do serviço Web são executados com `npm test`.
 
+## Publicação
+
+Aplicação: https://n695-clinica-veterinaria.vercel.app (Vercel, com banco PostgreSQL no Neon).
+A cada publicação, o script `vercel-build` cria as tabelas que ainda não existem antes do build.
+
 ## Uso de IA generativa
 
 Este projeto foi desenvolvido com apoio de IA generativa (Claude Code).
